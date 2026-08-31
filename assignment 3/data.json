@@ -1,0 +1,82 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "role": "admin",
+      "username": "admin",
+      "password": "admin123",
+      "name": "Library Admin"
+    },
+    {
+      "id": 2,
+      "role": "student",
+      "username": "student1",
+      "password": "student123",
+      "name": "Arushi Karmakar"
+    },
+    {
+      "id": 3,
+      "role": "faculty",
+      "username": "faculty1",
+      "password": "faculty123",
+      "name": "Dr. Sharma"
+    }
+  ],
+
+  "books": [
+    {
+      "bookId": "B001",
+      "title": "Database Management System",
+      "author": "Raghu Ramakrishnan",
+      "available": false
+    },
+    {
+      "bookId": "B002",
+      "title": "Compiler Design",
+      "author": "Alfred V. Aho",
+      "available": true
+    },
+    {
+      "bookId": "B003",
+      "title": "Operating System Concepts",
+      "author": "Abraham Silberschatz",
+      "available": false
+    },
+    {
+      "bookId": "B004",
+      "title": "Data Structures Using C",
+      "author": "Reema Thareja",
+      "available": true
+    },
+    {
+      "bookId": "B005",
+      "title": "Computer Networks",
+      "author": "Andrew S. Tanenbaum",
+      "available": true
+    }
+  ],
+
+  "issuedBooks": [
+    {
+      "issueId": 101,
+      "bookId": "B001",
+      "userId": 2,
+      "issueDate": "2026-08-01",
+      "dueDate": "2026-08-10",
+      "returnDate": ""
+    },
+    {
+      "issueId": 102,
+      "bookId": "B003",
+      "userId": 3,
+      "issueDate": "2026-08-02",
+      "dueDate": "2026-08-12",
+      "returnDate": ""
+    }
+  ],
+
+  "fineRules": {
+    "student": 5,
+    "faculty": 2
+  }
+}

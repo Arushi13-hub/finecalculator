@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Library Fine Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2><i class="fas fa-book-reader"></i> Library</h2>
+
+        <ul>
+
+            <li><a href="#"><i class="fas fa-home"></i> Dashboard</a></li>
+
+            <li><a href="#"><i class="fas fa-book"></i> Manage Books</a></li>
+
+            <li><a href="#"><i class="fas fa-user-graduate"></i> Students</a></li>
+
+            <li><a href="#"><i class="fas fa-chalkboard-teacher"></i> Faculty</a></li>
+
+            <li><a href="#"><i class="fas fa-book-open"></i> Issue Books</a></li>
+
+            <li><a href="#"><i class="fas fa-undo"></i> Return Books</a></li>
+
+            <li><a href="#"><i class="fas fa-money-bill-wave"></i> Fine Reports</a></li>
+
+            <li><a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+
+        <header>
+
+            <h1>Admin Dashboard</h1>
+
+            <p>Welcome, Administrator</p>
+
+        </header>
+
+        <!-- Dashboard Cards -->
+        <section class="cards">
+
+            <div class="card">
+                <i class="fas fa-book"></i>
+                <h3>500</h3>
+                <p>Total Books</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-book-reader"></i>
+                <h3>120</h3>
+                <p>Books Issued</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-users"></i>
+                <h3>300</h3>
+                <p>Registered Users</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-rupee-sign"></i>
+                <h3>₹12,500</h3>
+                <p>Fine Collected</p>
+            </div>
+
+        </section>
+
+        <!-- Book Management -->
+        <section class="table-section">
+
+            <h2>Manage Books</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Book ID</th>
+                        <th>Book Name</th>
+                        <th>Author</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>101</td>
+                        <td>Database Management System</td>
+                        <td>Korth</td>
+                        <td>Available</td>
+                        <td>
+                            <button>Edit</button>
+                            <button>Delete</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>102</td>
+                        <td>Compiler Design</td>
+                        <td>Aho</td>
+                        <td>Issued</td>
+                        <td>
+                            <button>Edit</button>
+                            <button>Delete</button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Fine Management -->
+        <section class="table-section">
+
+            <h2>Pending Fine Details</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>User</th>
+                        <th>Book</th>
+                        <th>Late Days</th>
+                        <th>Fine</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Rahul Sharma</td>
+                        <td>Operating System</td>
+                        <td>4</td>
+                        <td>₹20</td>
+                    </tr>
+
+                    <tr>
+                        <td>Priya Verma</td>
+                        <td>Computer Networks</td>
+                        <td>2</td>
+                        <td>₹10</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
