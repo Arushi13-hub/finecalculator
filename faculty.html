@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Dashboard | Library Fine Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2><i class="fas fa-book-reader"></i> Library</h2>
+
+        <ul>
+            <li><a href="#"><i class="fas fa-home"></i> Dashboard</a></li>
+            <li><a href="#"><i class="fas fa-book"></i> My Books</a></li>
+            <li><a href="#"><i class="fas fa-history"></i> Borrow History</a></li>
+            <li><a href="#"><i class="fas fa-money-bill-wave"></i> Fine Details</a></li>
+            <li><a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+
+        <header>
+            <h1>Faculty Dashboard</h1>
+            <p>Welcome, Faculty Member</p>
+        </header>
+
+        <!-- Summary Cards -->
+        <section class="cards">
+
+            <div class="card">
+                <i class="fas fa-book"></i>
+                <h3>5</h3>
+                <p>Books Issued</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-check-circle"></i>
+                <h3>18</h3>
+                <p>Books Returned</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-calendar-alt"></i>
+                <h3>7 Days</h3>
+                <p>Next Due</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-rupee-sign"></i>
+                <h3>₹8</h3>
+                <p>Pending Fine</p>
+            </div>
+
+        </section>
+
+        <!-- Issued Books -->
+        <section class="table-section">
+
+            <h2>Issued Books</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Book ID</th>
+                        <th>Book Name</th>
+                        <th>Issue Date</th>
+                        <th>Due Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>301</td>
+                        <td>Artificial Intelligence</td>
+                        <td>01-Aug-2026</td>
+                        <td>20-Aug-2026</td>
+                        <td>Issued</td>
+                    </tr>
+
+                    <tr>
+                        <td>412</td>
+                        <td>Machine Learning</td>
+                        <td>28-Jul-2026</td>
+                        <td>16-Aug-2026</td>
+                        <td>Issued</td>
+                    </tr>
+
+                    <tr>
+                        <td>523</td>
+                        <td>Computer Networks</td>
+                        <td>15-Jul-2026</td>
+                        <td>30-Jul-2026</td>
+                        <td>Overdue</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Fine Details -->
+        <section class="table-section">
+
+            <h2>Fine Details</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Book</th>
+                        <th>Late Days</th>
+                        <th>Fine Per Day</th>
+                        <th>Total Fine</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Computer Networks</td>
+                        <td>4</td>
+                        <td>₹2</td>
+                        <td>₹8</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
